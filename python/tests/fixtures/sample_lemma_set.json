@@ -1,0 +1,17 @@
+{
+  "lemmas": [
+    {
+      "subject": "john",
+      "predicate": "is_tall",
+      "polarity": true,
+      "raw": "John is tall"
+    },
+    {
+      "subject": "john",
+      "predicate": "is_doctor",
+      "polarity": true,
+      "raw": "John is a doctor"
+    }
+  ],
+  "entities": ["john"]
+}
